@@ -1,106 +1,96 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Sony Entertainment Television HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png" group-title="Sony Live",Sony Entertainment Television HD
-https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony SAB HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB_HD.png" group-title="Sony Live",Sony SAB HD
-https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony PAL" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pal.png" group-title="Sony Live",Sony PAL
-https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony WAH" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Wah.png" group-title="Sony Live",Sony WAH
-https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony MAX" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_SD.png" group-title="Sony Live",Sony MAX
-https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony MAX HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_HD.png" group-title="Sony Live",Sony MAX HD
-https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony MAX 2" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_MAX2.png" group-title="Sony Live",Sony MAX 2
-https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony PIX HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pix_HD.png" group-title="Sony Live",Sony PIX HD
-https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony BBC Earth HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_BBC_Earth_HD.png" group-title="Sony Live",Sony BBC Earth HD
-https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony YAY !!" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/12_259.png" group-title="Sony Live",Sony YAY !!
-https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Marathi !!" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Marathi_SD.png" group-title="Sony Live",Sony Marathi !!
-https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony AATH" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_aath.png" group-title="Sony Live",Sony AATH
-https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="Sony Live",Sony Sports 1
-https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 1 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/21_266.png" group-title="Sony Live",Sony Sports 1 HD
-https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_261.png" group-title="Sony Live",Sony Sports 2
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 2 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/23_267.png" group-title="Sony Live",Sony Sports 2 HD
-https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="Sony Live",Sony Sports 3 Hindi
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/25_276.png" group-title="Sony Live",Sony Sports 3 Hindi HD
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="Sony Live",Sony Sports 4 Tamil
-https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 4 Telugu" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/39_277.png" group-title="Sony Live",Sony Sports 4 Telugu
-https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 4 Kannada" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/SONY-SPORTS-TEN-4-KANNADA.png" group-title="Sony Live",Sony Sports 4 Kannada
-https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/18_265.png" group-title="Sony Live",Sony Sports 5
-https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
+https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
 #EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sony Live",Sony Sports 5 HD
-https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1795929098~acl=/*~id=73777812171987987991983100411553~hmac=94abcdb71644ced6cf7b6eb35bdae60c940c91c71ead91b61de11917cb9ea731
-#EXTINF:-1 tvg-id="4250425" tvg-name="Perth Scorchers Women Vs Brisbane Heat Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250425_53125_BH-W_PS-W_fc-web_1793352701220.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Perth Scorchers Women Vs Brisbane Heat Women
-https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [ENG] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [ENG] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795959237~acl=/*~id=05144114417713726788697787849308~hmac=a9bfc88bea35993cf02bacf0ce9f67a399e81a3fcc4edd813858de46469b12dc
-#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [HIN] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [HIN] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795959237~acl=/*~id=05144114417713726788697787849308~hmac=a9bfc88bea35993cf02bacf0ce9f67a399e81a3fcc4edd813858de46469b12dc
-#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [TAM] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [TAM] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795959237~acl=/*~id=05144114417713726788697787849308~hmac=a9bfc88bea35993cf02bacf0ce9f67a399e81a3fcc4edd813858de46469b12dc
-#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [TEL] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [TEL] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795959237~acl=/*~id=05144114417713726788697787849308~hmac=a9bfc88bea35993cf02bacf0ce9f67a399e81a3fcc4edd813858de46469b12dc
-#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [KAN] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [KAN] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795959237~acl=/*~id=05144114417713726788697787849308~hmac=a9bfc88bea35993cf02bacf0ce9f67a399e81a3fcc4edd813858de46469b12dc
-#EXTINF:-1 tvg-name="BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG] - DP World Tour @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795959237~acl=/*~id=05144114417713726788697787849308~hmac=a9bfc88bea35993cf02bacf0ce9f67a399e81a3fcc4edd813858de46469b12dc
-#EXTINF:-1 tvg-id="B0HMC669H2" tvg-name="India tour of New Zealand 2026 - 2nd Test - New Zealand vs India @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/11/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India
+https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1795965178~acl=/*~id=85833850413582946325046692257105~hmac=1aae482e27f5aa31ea6ac6639f215a5a109752ea1f5ec3bfc4fb6d77c61fc3d2
+#EXTINF:-1 tvg-id="4250646" tvg-name="England Vs Australia @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/wevb.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | England Vs Australia
+https://in-mc-vod.fancode.com/mumbai/4250646_english_hls_8d86f1035015061_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251059" tvg-name="Abu Dhabi Knight Riders Vs Sharjah Warriorz @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251059_53162_ADKR_SW_FC-APP.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Abu Dhabi Knight Riders Vs Sharjah Warriorz
+https://in-mc-vod.fancode.com/mumbai/4251059_english_hls_a22f13544c18835_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="139989" tvg-name="Race Day @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Race Day
+https://in-mc-vod.fancode.com/mumbai/139989_english_hls_f5611b4dbb10682_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG] - ACC Men's Asia Cup Rising Stars 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG] - ACC Men's Asia Cup Rising Stars 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b
+#EXTINF:-1 tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN] - ACC Men's Asia Cup Rising Stars 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN] - ACC Men's Asia Cup Rising Stars 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b
+#EXTINF:-1 tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM] - ACC Men's Asia Cup Rising Stars 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM] - ACC Men's Asia Cup Rising Stars 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b
+#EXTINF:-1 tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL] - ACC Men's Asia Cup Rising Stars 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL] - ACC Men's Asia Cup Rising Stars 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b
+#EXTINF:-1 tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN] - ACC Men's Asia Cup Rising Stars 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN] - ACC Men's Asia Cup Rising Stars 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b
+#EXTINF:-1 tvg-id="B0HQP2FZQN" tvg-name="England tour of Australia 2026 - 4th T20I - Australia vs England @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5d15b766-dd8d-489e-a00b-c9501ff25c0b/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",England tour of Australia 2026 - 4th T20I - Australia vs England
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd
-#EXTINF:-1 tvg-id="B0HBMT8GPF" tvg-name="Womens Big Bash League 2026 - 39th Match - Brisbane Heat Women vs Perth Scorchers Women @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.af84cfba-2a7f-48e7-bd8e-d70515f26873/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",Womens Big Bash League 2026 - 39th Match - Brisbane Heat Women vs Perth Scorchers Women
+#KODIPROP:inputstream.adaptive.license_key=f0bce3c51ad31363f1da724db1735f6d:eaf88e8f6db5f7de84ef388339fcbf30
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/tpzkpamepv/out/v1/8d3f27b29c74424380591354d7826e51/cenc.mpd
+#EXTINF:-1 tvg-id="B0HS8V4C1N" tvg-name="International League T20 2026 - 11th Match - Abu Dhabi Knight Riders vs Sharjah Warriorz @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cd55785a-f89d-4d92-997c-2838dc8488dd/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",International League T20 2026 - 11th Match - Abu Dhabi Knight Riders vs Sharjah Warriorz
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ed6cbc6d1dd568da22abe5ab4bb705b6:9719c35de9d4de1ae60044ffc8e04b92
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnyxellnjk/out/v1/1b2e2fbf0948472692d642af94382452/cenc.mpd
-#EXTINF:-1 tvg-name="ENG | NBA TV International: WNBL Full Court @virat10" tvg-id="amzn1.dv.gti.b4ba0efc-9084-47ad-90b4-557daef738b8" tvg-lang="ENGLISH" tvg-logo="https://m.media-amazon.com/images/I/71g5eWgEdLL.jpg" group-title="Prime Video | Sportlink",ENG | NBA TV International: WNBL Full Court
+#KODIPROP:inputstream.adaptive.license_key=8a3760700764c7ec2b666fe60d9e1afa:4a8304da04c679d8e7ce96d85c92fa8f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1/645c17084c7641e5be28111ba80d63c3/cenc.mpd
+#EXTINF:-1 tvg-id="B0HT755ZQ1" tvg-name="ACC Mens Asia Cup Rising Stars 2026 - Final - Sri Lanka A vs Pakistan A @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.210b0c4e-4917-46c7-8a3a-d57c7aceeae1/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",ACC Mens Asia Cup Rising Stars 2026 - Final - Sri Lanka A vs Pakistan A
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Da-mcst2q5P9xtPY18Hqog","k":"eLKrJNiNns2yRjFz38GUXw"},{"kty":"oct","kid":"t3DVtLtrWU2vmFhFqumqXw","k":"sMtG0tMc8ES8c9tx6YZfbw"}]}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-referrer=https://www.primevideo.com/
-#EXTVLCOPT:http-origin=https://www.primevideo.com
-#EXTHTTP:{"referer":"https://www.primevideo.com/","origin":"https://www.primevideo.com"}
-https://a100live-pv-ta-amazon.akamaized.net/bom-nitro/live/clients/dash/enc/kx7abkoz8y/out/v1/cb43624f6eb9424c9bfdd60ceea06549/cenc.mpd
-#EXTINF:-1 tvg-name="ENG | FanCode 2: Stay Tuned Slate @virat10" tvg-id="amzn1.dv.gti.0a5edca3-abc6-4a35-893d-2a9749426588" tvg-lang="ENGLISH" tvg-logo="https://m.media-amazon.com/images/I/A1ilv50jNEL.jpg" group-title="Prime Video | Sportlink",ENG | FanCode 2: Stay Tuned Slate
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd
+#EXTINF:-1 tvg-id="amzn1.dv.gti.461957b3-a745-42c2-be87-ba453e13b9ff" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.461957b3-a745-42c2-be87-ba453e13b9ff/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Prime Video | Sportlink",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"GZSx3339LoqNe5vz-5AChQ","k":"IqFESz2hjhORkWZbPWUoNQ"},{"kty":"oct","kid":"t3DVtLtrWU2vmFhFqumqXw","k":"sMtG0tMc8ES8c9tx6YZfbw"}]}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-referrer=https://www.primevideo.com/
-#EXTVLCOPT:http-origin=https://www.primevideo.com
-#EXTHTTP:{"referer":"https://www.primevideo.com/","origin":"https://www.primevideo.com"}
-https://a100live-pv-ta-amazon.akamaized.net/bom-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-name="ENG | FanCode 1: Sydney Sixers vs Perth Scorchers @virat10" tvg-id="amzn1.dv.gti.bdbce98b-62eb-44c7-b647-c1818b86ef6c" tvg-lang="ENGLISH" tvg-logo="https://m.media-amazon.com/images/S/combee-overridden-images/a/f/2/af2d50809ff4ab0809181077acd7d4e6.jpg" group-title="Prime Video | Sportlink",ENG | FanCode 1: Sydney Sixers vs Perth Scorchers
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=da2563c4ea4756ab2a5bf7b5597b6278:e2ca2eef1d99b032edf2353434752bab
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ovkadj973b/out/v1/76cef486047b4ff8a3320103c3915de9/cenc.mpd
+#EXTINF:-1 tvg-id="amzn1.dv.gti.bd7bce43-7cd3-4a9b-b62e-1d2c4f464396" tvg-name="Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026 @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.bd7bce43-7cd3-4a9b-b62e-1d2c4f464396/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Prime Video | Sportlink",Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"gt_KI46MS0MKMmnbcZZduQ","k":"oAsoyvSsYo53pVPUQMDdyg"},{"kty":"oct","kid":"t3DVtLtrWU2vmFhFqumqXw","k":"sMtG0tMc8ES8c9tx6YZfbw"}]}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-referrer=https://www.primevideo.com/
-#EXTVLCOPT:http-origin=https://www.primevideo.com
-#EXTHTTP:{"referer":"https://www.primevideo.com/","origin":"https://www.primevideo.com"}
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f6bfe7e7e20c80cb5593272463a69397:7de70b7e6a4f8b1bef9bbb8f0b5ae7fa
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd
 #EXTINF:-1 tvg-name="Bigboss 24/7 live-HINDI @virat10" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/2305/1788708712305-h.jpg" group-title="Jio Hotstar | Sportlink", Bigboss 24/7 live-HINDI
 #EXTVLCOPT:http-user-agent=Virat
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
